@@ -11,3 +11,5 @@ public class boolean_check {
             System.out.println("It is not an integer.");
         }
 }}
+
+//System.out.println(sc.hasNextInt()); 
