@@ -12,6 +12,13 @@ public class user_input {
         int sum = a + b;
         System.out.println("The Sum of the numbers: " + sum);
         sc.close();
-        
+        //boolean b1 = sc.hasNextInt();
+        //System.out.println("The boolean value is: " + sc.hasNextInt());
+        //String str = sc.next();
+        //System.out.println("The String is: " + str);
+        //String str1 = sc.nextLine();
+        //System.out.println("The String is: " + str1);
+        //float f1 = sc.nextFloat();
+        //System.out.println("The Float value is: " + f1);
     }
 }
